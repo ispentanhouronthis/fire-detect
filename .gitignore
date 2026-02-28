@@ -1,0 +1,22 @@
+# Dataset (too large for GitHub — download separately)
+datasets/
+*.zip
+
+# Model weights (auto-downloaded by ultralytics)
+*.pt
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and runtime output
+detection_log.csv
+*.log
+/tmp/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
